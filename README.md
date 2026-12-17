@@ -83,6 +83,7 @@ Open Used_Car_Price_Estimation.ipynb in Jupyter Notebook or Google Colab and exe
 ## Author
 
 Anaomy Somoll
+Kanharatana Huot
 
 Computer Science | Management Information Systems
 
